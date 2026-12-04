@@ -62,5 +62,5 @@ Run `python -m unittest -v`. A successful run reports six passing tests:
 - Boundary: zero amount is retained.
 - Boundary: invalid date and negative amount are removed.
 - Boundary: empty input produces an empty totals table without crashing.
-- Boundary: missing required columns raises a clear `ValueError`.
+- Boundary: missing required columns raises a clear `ValueError`
 
