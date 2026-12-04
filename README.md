@@ -64,13 +64,3 @@ Run `python -m unittest -v`. A successful run reports six passing tests:
 - Boundary: empty input produces an empty totals table without crashing.
 - Boundary: missing required columns raises a clear `ValueError`.
 
-## Limitations
-- The data is fictional and small; results are for demonstration only.
-- Median imputation is a simple strategy and may not suit every financial dataset.
-- The script treats negative values as invalid expenses; refunds/credits would need a separate rule.
-- Currency is assumed to be a single consistent unit (₹) and is not converted.
-- Exact duplicate detection checks all columns; records with different descriptions or IDs are not considered exact duplicates.
-- The script does not perform outlier detection or infer missing dates.
-
-## Data privacy
-No real personal, banking, or confidential information is included. Do not add credentials or sensitive financial records before sharing the project.
